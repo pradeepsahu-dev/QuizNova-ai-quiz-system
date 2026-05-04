@@ -1,5 +1,9 @@
 # 🚀 QuizNova – AI Powered Quiz System
 
+# 🌐 Live Demo
+  🔗  https://pradeepsahu-dev.github.io/QuizNova-ai-quiz-system/
+
+
 QuizNova is a modern web-based quiz platform where users can sign up, log in, attempt quizzes on different subjects, and interact with an AI chatbot for real-time help.
 
 
@@ -56,22 +60,3 @@ YOUR_API_KEY
   - AI API key should be kept secure (not for production use)
 
 
-# 📂 Project Structure
-
-
-📁 QuizNova
-┣ 📁 js
-┃ ┣ store.js
-┃ ┣ dashboard.js
-┃ ┣ quiz.js
-┃ ┣ chatbot.js
-┃ ┗ login.js
-┣ 📁 css
-┣ index.html
-┣ student-dashboard.html
-┣ quiz.html
-┣ leaderboard.html
-┗ history.html
-
-
--------------
