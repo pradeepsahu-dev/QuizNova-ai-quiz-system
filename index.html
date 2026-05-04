@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizNova</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center p-4 animate-fade-in overflow-hidden">
+
+    <canvas id="particle-canvas" class="fixed inset-0 pointer-events-none -z-10" style="opacity: 0.6;"></canvas>
+
+    <div class="w-full max-w-md animate-slide-up animate-float z-10">
+
+        <!-- Logo -->
+        <div class="text-center mb-8">
+            <h1 class="text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2">
+                 QuizNova
+            </h1>
+            <p class="text-muted-foreground">Master Your Knowledge</p>
+        </div>
+
+        <div class="glass-card border-2 rounded-xl overflow-hidden">
+
+            <div class="p-6 pb-4">
+                <h2 class="text-2xl font-semibold">Welcome Back</h2>
+            </div>
+
+            <div class="p-6 pt-0">
+
+                <!-- Tabs -->
+                <div class="grid grid-cols-2 bg-muted p-1 rounded-lg mb-6">
+                    <button id="tab-student" onclick="switchTab('student')"
+                        class="bg-background text-foreground rounded-md py-2">
+                        Student
+                    </button>
+
+                    <button id="tab-admin" onclick="switchTab('admin')"
+                        class="text-muted-foreground rounded-md py-2">
+                        Admin
+                    </button>
+                </div>
+
+                <!-- STUDENT LOGIN -->
+                <div id="content-student">
+
+                    <form id="student-form" class="space-y-4">
+                        <input id="student-email" type="email" placeholder="Email"
+                            class="w-full p-2 border rounded" required>
+
+                        <input id="student-password" type="password" placeholder="Password"
+                            class="w-full p-2 border rounded" required>
+
+                        <button type="submit"
+                            class="w-full bg-primary text-white p-2 rounded">
+                            Login
+                        </button>
+                    </form>
+
+                    <!-- 🔥 SIGNUP ADD KIYA YAHA -->
+                    <div class="mt-4 text-center">
+                        <p class="text-sm text-muted-foreground">Create new account</p>
+                    </div>
+
+                    <div class="space-y-3 mt-2">
+                        <input id="signup-email" type="email" placeholder="Enter email"
+                            class="w-full p-2 border rounded">
+
+                        <input id="signup-password" type="password" placeholder="Enter password"
+                            class="w-full p-2 border rounded">
+
+                        <select id="signup-role" class="w-full p-2 border rounded">
+                            <option value="student">Student</option>
+                            <option value="admin">Admin</option>
+                        </select>
+
+                        <button onclick="handleSignup()"
+                            class="w-full bg-green-500 text-white p-2 rounded">
+                            Sign Up
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- ADMIN LOGIN -->
+                <div id="content-admin" class="hidden">
+
+                    <form id="admin-form" class="space-y-4">
+                        <input id="admin-email" type="email" placeholder="Admin Email"
+                            class="w-full p-2 border rounded" required>
+
+                        <input id="admin-password" type="password" placeholder="Password"
+                            class="w-full p-2 border rounded" required>
+
+                        <button type="submit"
+                            class="w-full bg-secondary text-white p-2 rounded">
+                            Login as Admin
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/store.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/login.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
